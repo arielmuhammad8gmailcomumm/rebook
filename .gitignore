@@ -2,3 +2,15 @@ public/uploads/covers/*
 public/uploads/chat/*
 !public/uploads/covers/.gitkeep
 !public/uploads/chat/.gitkeep
+
+# Sistem operasi & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+*.swp
+
+# Konfigurasi lokal (jika dibuat)
+.env

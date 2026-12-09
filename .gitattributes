@@ -1,0 +1,5 @@
+# Samakan akhir baris agar tidak muncul peringatan LF/CRLF saat commit dari Windows
+* text=auto
+*.png binary
+*.jpg binary
+*.webp binary

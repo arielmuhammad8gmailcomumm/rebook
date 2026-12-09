@@ -1,6 +1,12 @@
 <?php
 $user = auth_user();
 
+// Jumlah pesanan masuk yang menunggu (badge di sidebar). Aman jika database bermasalah.
+$pendingCount = 0;
+if ($user) {
+    try { $pendingCount = (new Order())->countPendingIncoming($user['id']); } catch (Throwable $e) { /* abaikan */ }
+}
+
 // [path, ikon, label, tampil untuk: guest|user|all]
 $menu = [
     ['/',               'bi-house-door', 'Beranda',   'all'],
@@ -40,6 +46,7 @@ $menu = [
                 if ($who === 'user' && !$user) continue; ?>
                 <a href="<?= url($path) ?>" class="side-link <?= is_active($path) ? 'active' : '' ?>">
                     <i class="bi <?= $icon ?>"></i><span><?= $label ?></span>
+                    <?php if ($path === '/orders/incoming' && $pendingCount > 0): ?><em class="side-badge"><?= $pendingCount ?></em><?php endif; ?>
                 </a>
             <?php endforeach; ?>
         </nav>
