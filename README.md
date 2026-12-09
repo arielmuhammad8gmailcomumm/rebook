@@ -101,7 +101,7 @@ Semua akun memakai password **`password123`**.
 | 2 | Bumi | Tere Liye | Novel & Fiksi | Seperti Baru | Rp 40.000 | Surabaya | Siti Rahma | Tersedia |
 | 3 | Bumi Manusia | Pramoedya Ananta Toer | Novel & Fiksi | Baik | Rp 55.000 | Jakarta | Rizky Hidayat | Tersedia |
 | 4 | Pulang | Leila S. Chudori | Novel & Fiksi | Baik | Rp 45.000 | Bandung | Dewi Lestari | Tersedia |
-| 5 | Perahu Kertas | Dee Lestari | Novel & Fiksi | Cukup | Rp 38.000 | Yogyakarta | Maya Anggraini | Tersedia |
+| 5 | Rindu | Tere Liye | Novel & Fiksi | Cukup | Rp 38.000 | Yogyakarta | Maya Anggraini | Tersedia |
 | 6 | Ronggeng Dukuh Paruk | Ahmad Tohari | Novel & Fiksi | Baik | Rp 42.000 | Semarang | Fajar Nugroho | Tersedia |
 | 7 | Cantik Itu Luka | Eka Kurniawan | Novel & Fiksi | Seperti Baru | Rp 60.000 | Jakarta | Rizky Hidayat | Tersedia |
 | 8 | Sang Pemimpi | Andrea Hirata | Novel & Fiksi | Cukup | Rp 30.000 | Malang | Budi Santoso | Tersedia |
@@ -114,7 +114,7 @@ Semua akun memakai password **`password123`**.
 | 15 | Doraemon Vol. 5 | Fujiko F. Fujio | Komik | Ada Cacat | Rp 12.000 | Medan | Nadia Putri | Tersedia |
 | 16 | Si Juki: Lika Liku Anak Kos | Faza Meonk | Komik | Seperti Baru | Rp 25.000 | Yogyakarta | Maya Anggraini | Tersedia |
 | 17 | Attack on Titan Vol. 1 | Hajime Isayama | Komik | Baik | Rp 20.000 | Jakarta | Rizky Hidayat | Tersedia |
-| 18 | Matematika SMA Kelas XI | Tim Penyusun | Pelajaran Sekolah | Ada Cacat | Rp 20.000 | Malang | Andi Pratama | Tersedia |
+| 18 | Linear Algebra and Its Applications | David C. Lay | Kuliah & Akademik | Ada Cacat | Rp 20.000 | Malang | Andi Pratama | Tersedia |
 | 19 | Fisika Dasar SMA Kelas X | Tim Penyusun | Pelajaran Sekolah | Cukup | Rp 25.000 | Malang | Andi Pratama | Tersedia |
 | 20 | Bahasa Inggris SMA Kelas XII | Tim Penyusun | Pelajaran Sekolah | Baik | Rp 18.000 | Surabaya | Siti Rahma | Tersedia |
 | 21 | Kimia SMA Kelas XI | Michael Purba | Pelajaran Sekolah | Cukup | Rp 30.000 | Semarang | Fajar Nugroho | Tersedia |
@@ -124,7 +124,7 @@ Semua akun memakai password **`password123`**.
 | 25 | Basis Data (Database Systems) | Connolly & Begg | Kuliah & Akademik | Baik | Rp 65.000 | Jakarta | Rizky Hidayat | Dipesan |
 | 26 | Kalkulus Jilid 1 | Edwin J. Purcell | Kuliah & Akademik | Cukup | Rp 55.000 | Malang | Andi Pratama | Tersedia |
 | 27 | Manajemen Pemasaran | Philip Kotler | Kuliah & Akademik | Baik | Rp 80.000 | Jakarta | Rizky Hidayat | Tersedia |
-| 28 | Pengantar Ilmu Hukum | R. Soeroso | Kuliah & Akademik | Baik | Rp 45.000 | Yogyakarta | Maya Anggraini | Tersedia |
+| 28 | The Concept of Law | H.L.A. Hart | Kuliah & Akademik | Baik | Rp 45.000 | Yogyakarta | Maya Anggraini | Tersedia |
 | 29 | Akuntansi Dasar | Tim Penyusun | Kuliah & Akademik | Cukup | Rp 50.000 | Semarang | Fajar Nugroho | Tersedia |
 | 30 | Fiqih Sunnah (Ringkasan) | Sayyid Sabiq | Agama | Baik | Rp 55.000 | Malang | Budi Santoso | Tersedia |
 | 31 | Riyadhus Shalihin | Imam Nawawi | Agama | Baik | Rp 60.000 | Bandung | Dewi Lestari | Tersedia |
@@ -132,7 +132,7 @@ Semua akun memakai password **`password123`**.
 | 33 | Sirah Nabawiyah | Shafiyyurrahman al-Mubarakfuri | Agama | Baik | Rp 70.000 | Yogyakarta | Maya Anggraini | Tersedia |
 | 34 | Rich Dad Poor Dad | Robert T. Kiyosaki | Bisnis & Keuangan | Baik | Rp 50.000 | Surabaya | Siti Rahma | Tersedia |
 | 35 | The Psychology of Money | Morgan Housel | Bisnis & Keuangan | Seperti Baru | Rp 75.000 | Jakarta | Rizky Hidayat | Tersedia |
-| 36 | Investasi Saham untuk Pemula | Tim Penyusun | Bisnis & Keuangan | Baik | Rp 40.000 | Semarang | Fajar Nugroho | Tersedia |
+| 36 | The Intelligent Investor | Benjamin Graham | Bisnis & Keuangan | Baik | Rp 40.000 | Semarang | Fajar Nugroho | Tersedia |
 | 37 | Bisnis Online ala Milenial | Tim Penyusun | Bisnis & Keuangan | Cukup | Rp 30.000 | Malang | Andi Pratama | Tersedia |
 | 38 | Atomic Habits | James Clear | Pengembangan Diri | Seperti Baru | Rp 60.000 | Malang | Budi Santoso | Tersedia |
 | 39 | Man's Search for Meaning | Viktor E. Frankl | Pengembangan Diri | Baik | Rp 45.000 | Bandung | Dewi Lestari | Tersedia |
