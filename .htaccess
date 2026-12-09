@@ -1,0 +1,4 @@
+# Mengarahkan semua request ke folder public/ (jika document root = folder proyek)
+RewriteEngine On
+RewriteRule ^$ public/ [L]
+RewriteRule ^((?!public/).*)$ public/$1 [L]

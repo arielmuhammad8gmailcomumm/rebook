@@ -1,0 +1,4 @@
+public/uploads/covers/*
+public/uploads/chat/*
+!public/uploads/covers/.gitkeep
+!public/uploads/chat/.gitkeep

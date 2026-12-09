@@ -1,0 +1,166 @@
+/* =========================================================
+   REBOOK - style.css
+   Gaya: sidebar ikon + kartu putih (Readify), detail & tombol
+   (Colophon), form bersih (BookSwap).
+   ========================================================= */
+:root {
+    --primary: #2B3A67;
+    --primary-dark: #222F55;
+    --green: #4C9A6A;
+    --green-dark: #3f8359;
+    --bg: #F6F4EF;
+    --card: #FFFFFF;
+    --border: #E8E5DD;
+    --text: #1F2430;
+    --muted: #6B7280;
+    --radius: 12px;
+    --shadow: 0 1px 3px rgba(31, 36, 48, .06);
+    --sidebar-w: 92px;
+}
+
+* { box-sizing: border-box; }
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 15px;
+}
+h1, h2, h3, .brand, .auth-brand { font-family: 'Lora', Georgia, serif; }
+a { color: var(--primary); text-decoration: none; }
+
+/* ---------- Layout ---------- */
+.app { min-height: 100vh; }
+.main { margin-left: var(--sidebar-w); min-height: 100vh; display: flex; flex-direction: column; }
+.content { flex: 1; padding: 8px 32px 32px; max-width: 1280px; width: 100%; }
+
+/* ---------- Sidebar ---------- */
+.sidebar {
+    position: fixed; inset: 0 auto 0 0; width: var(--sidebar-w);
+    background: var(--card); border-right: 1px solid var(--border);
+    display: flex; flex-direction: column; align-items: center;
+    padding: 20px 8px; z-index: 100;
+}
+.brand { display: flex; flex-direction: column; align-items: center; color: var(--primary); font-weight: 700; margin-bottom: 24px; line-height: 1.1; }
+.brand i { font-size: 28px; }
+.brand span { font-size: 15px; letter-spacing: .5px; margin-top: 2px; }
+
+.side-nav { display: flex; flex-direction: column; gap: 4px; width: 100%; flex: 1; }
+.side-link {
+    display: flex; flex-direction: column; align-items: center; gap: 2px;
+    padding: 10px 4px; border-radius: 10px; color: var(--muted); font-size: 11.5px; font-weight: 500;
+    transition: background .15s, color .15s;
+}
+.side-link i { font-size: 20px; }
+.side-link:hover { background: #F1EFE9; color: var(--primary); }
+.side-link.active { background: #E9ECF5; color: var(--primary); }
+.side-bottom { width: 100%; border-top: 1px solid var(--border); padding-top: 8px; }
+
+/* ---------- Topbar ---------- */
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 24px 32px 16px; }
+.search-box {
+    flex: 1; max-width: 520px; position: relative;
+}
+.search-box i { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--muted); }
+.search-box input {
+    width: 100%; height: 46px; padding: 0 16px 0 44px;
+    border: 1px solid var(--border); border-radius: 12px; background: var(--card); font-size: 14.5px;
+}
+.search-box input:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(43, 58, 103, .12); }
+.topbar-actions { display: flex; align-items: center; gap: 12px; }
+.hello { color: var(--muted); font-size: 14px; }
+
+/* ---------- Tombol ---------- */
+.btn { border-radius: 10px; font-weight: 500; font-size: 14px; padding: 9px 18px; }
+.btn-rebook { background: var(--primary); color: #fff; border: 1px solid var(--primary); }
+.btn-rebook:hover { background: var(--primary-dark); color: #fff; }
+.btn-sell { background: var(--green); color: #fff; border: 1px solid var(--green); }
+.btn-sell:hover { background: var(--green-dark); color: #fff; }
+.btn-ghost { background: transparent; color: var(--primary); border: 1px solid var(--primary); }
+.btn-ghost:hover { background: #E9ECF5; color: var(--primary); }
+.btn-sm { padding: 6px 14px; font-size: 13px; }
+
+/* ---------- Hero ---------- */
+.hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 36px; margin: 8px 0 28px; display: flex; justify-content: space-between; align-items: center; gap: 24px;
+    box-shadow: var(--shadow);
+}
+.hero-title { font-size: 2rem; font-weight: 700; margin: 14px 0 10px; color: var(--text); }
+.hero-text { color: var(--muted); max-width: 520px; margin-bottom: 22px; }
+.hero-art { width: 200px; height: 200px; border-radius: 24px; background: #E9ECF5; color: var(--primary); align-items: center; justify-content: center; font-size: 84px; flex-shrink: 0; }
+.chip-soft { display: inline-flex; align-items: center; gap: 6px; background: #E9ECF5; color: var(--primary); padding: 5px 12px; border-radius: 999px; font-size: 13px; font-weight: 500; }
+
+/* ---------- Section ---------- */
+.section-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 14px; }
+.section-title { font-size: 1.35rem; font-weight: 600; margin: 0; }
+.view-all { font-size: 13.5px; color: var(--primary); }
+
+/* ---------- Chip kategori ---------- */
+.chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.chip {
+    background: var(--card); border: 1px solid var(--border); color: var(--text);
+    padding: 8px 20px; border-radius: 10px; font-size: 14px; transition: all .15s;
+}
+.chip:hover { border-color: var(--primary); color: var(--primary); }
+.chip.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+
+/* ---------- Kartu buku horizontal (New Release) ---------- */
+.book-card {
+    display: flex; gap: 16px; background: var(--card); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 14px; box-shadow: var(--shadow); height: 100%;
+}
+.book-cover {
+    width: 96px; height: 136px; flex-shrink: 0; border-radius: 6px; overflow: hidden;
+    display: flex; align-items: flex-end; padding: 8px; color: #fff; font-family: 'Lora', serif; font-size: 12px; font-weight: 600; line-height: 1.2;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .15);
+}
+.book-cover img { width: 100%; height: 100%; object-fit: cover; }
+.book-info { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.tag { align-self: flex-start; background: #EFEDE7; color: var(--muted); font-size: 11.5px; padding: 2px 10px; border-radius: 999px; }
+.book-title { font-size: 1.05rem; font-weight: 600; margin: 8px 0 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.book-author { color: var(--muted); font-size: 13px; margin: 0; }
+.book-meta { color: var(--muted); font-size: 12.5px; margin: 6px 0 0; }
+.book-bottom { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 10px; }
+.price { font-size: 1.05rem; color: var(--text); }
+
+/* ---------- Kartu vertikal kecil (Rekomendasi) ---------- */
+.book-mini { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px; display: block; color: var(--text); height: 100%; }
+.book-mini .book-cover { width: 100%; height: 170px; margin-bottom: 10px; }
+.book-mini strong { display: block; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.book-mini small { color: var(--muted); }
+
+/* ---------- Panel / form (BookSwap) ---------- */
+.panel { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; box-shadow: var(--shadow); }
+.form-label { font-weight: 500; font-size: 14px; }
+.form-label .req { color: #D64545; }
+.form-control, .form-select { border-radius: 10px; border-color: var(--border); padding: 10px 14px; }
+.form-control:focus, .form-select:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(43, 58, 103, .12); }
+
+/* ---------- Halaman login/register ---------- */
+.auth-body { display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 24px; }
+.auth-wrap { width: 100%; max-width: 440px; }
+.auth-brand { display: block; text-align: center; font-size: 1.8rem; font-weight: 700; color: var(--primary); margin-bottom: 20px; }
+
+/* ---------- Pesan kosong / error ---------- */
+.empty-state { text-align: center; padding: 72px 16px; }
+.empty-code { font-family: 'Lora', serif; font-size: 4rem; font-weight: 700; color: var(--primary); opacity: .25; }
+
+.footer { text-align: center; color: var(--muted); font-size: 13px; padding: 20px; border-top: 1px solid var(--border); }
+
+/* ---------- Mobile: sidebar jadi menu bawah ---------- */
+@media (max-width: 991.98px) {
+    .main { margin-left: 0; padding-bottom: 72px; }
+    .sidebar {
+        inset: auto 0 0 0; width: 100%; height: 64px; flex-direction: row;
+        border-right: 0; border-top: 1px solid var(--border); padding: 4px 8px;
+    }
+    .brand { display: none; }
+    .side-nav { flex-direction: row; justify-content: space-around; gap: 0; }
+    .side-link { flex: 1; padding: 6px 2px; font-size: 10.5px; }
+    .side-link i { font-size: 19px; }
+    .side-bottom { width: auto; border-top: 0; padding: 0; display: flex; }
+    .topbar { padding: 16px; }
+    .content { padding: 4px 16px 24px; }
+    .hero { padding: 24px; }
+    .hero-title { font-size: 1.5rem; }
+}
